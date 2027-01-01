@@ -1,0 +1,5 @@
+VISAI OpenSpeech Streaming (research preview), by VISAI AI.
+Original model: https://huggingface.co/VISAI-AI/visai-openspeech-streaming-flash-preview
+Quantized ONNX redistribution by PyThaiNLP, exact source revision: https://huggingface.co/pythainlp/pythaiasr-visai-openspeech-streaming-flash-preview-onnx/tree/b35abbf0f09cd01d791ca58be16138ba3caad6d6
+License: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).
+This package re-packages unmodified public INT8 encoder, FP32 frontend, tokenizer, and spec; no fine-tuning or additional quantization by GSENc. Original and conversion credit retained. Nori's separate adapter is Apache-2.0 and derived from PyThaiASR (https://github.com/PyThaiNLP/pythaiasr), source commit 8baf780fa2a9a12ef12b153ee5d0da9838b27a80. No model code is embedded in this data-only package.

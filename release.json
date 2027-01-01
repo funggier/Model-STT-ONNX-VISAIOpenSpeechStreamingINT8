@@ -1,0 +1,50 @@
+{
+  "provider": "LocalONNX",
+  "kind": "stt",
+  "package_id": "visai-openspeech-streaming-int8",
+  "version": "1.0.0",
+  "release_filename": "Model-STT-ONNX-VISAIOpenSpeechStreamingINT8-v1.0.0.onnxmodel",
+  "original_archive_sha256": "7e404b2b8a60cab6b37c81a033d32d82d2e578e89412f39eef82dedeba6e05a9",
+  "original_archive_size_bytes": 182642326,
+  "source": "https://huggingface.co/pythainlp/pythaiasr-visai-openspeech-streaming-flash-preview-onnx/tree/b35abbf0f09cd01d791ca58be16138ba3caad6d6",
+  "source_revision": "b35abbf0f09cd01d791ca58be16138ba3caad6d6",
+  "rights": {
+    "spdx": "CC-BY-SA-4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "VISAI OpenSpeech by VISAI AI; INT8 conversion by PyThaiNLP. Repackaged unchanged with license and notice.",
+    "source": "https://huggingface.co/pythainlp/pythaiasr-visai-openspeech-streaming-flash-preview-onnx/tree/b35abbf0f09cd01d791ca58be16138ba3caad6d6",
+    "review_status": "verified",
+    "usage": "commercial-allowed"
+  },
+  "usage": "commercial-allowed",
+  "payload_files": 6,
+  "payload_manifest": {
+    "LICENSE.txt": {
+      "sha256": "cde7883b9050a1104f4ac19a1572aafd6e5d7323b68351aaf51fbf4beba54966",
+      "size": 18375
+    },
+    "NOTICE.txt": {
+      "sha256": "80b3097268f365133642190cd4410a93befa3c0ef40476d89668cd1a552b3768",
+      "size": 836
+    },
+    "assets/encoder_chunk_c5.int8.onnx": {
+      "sha256": "bbe240fe4f8db49db10d5a86402ea325847367ad864e875dff1e3a669ab43400",
+      "size": 266345482
+    },
+    "assets/frontend.fp32.onnx": {
+      "sha256": "ce652eb1c30328b60a1c20381640552dd66f8dae03c2b59b7331f315cbf1e2aa",
+      "size": 1147710
+    },
+    "assets/spec.json": {
+      "sha256": "03d1594837955c6272ecdde15e845ee01c788e5077965c354b735856502e1c2f",
+      "size": 212593
+    },
+    "assets/tokenizer.model": {
+      "sha256": "09932f3fff6cd869cc91de5bfb4f76599bff373e22bc1d26fe334a21dba3775f",
+      "size": 437113
+    }
+  },
+  "review_note": "Public CC BY-SA 4.0 source and derivative exact pins verified. Data-only CTC streaming package; native Windows CPU verified actual Thai partial before end, RTF and resident reuse. Requires Nori v0.47.30 streaming adapter; no claim of universal perfect accuracy.",
+  "publication_status": "prepared-local",
+  "inference_tested": true
+}

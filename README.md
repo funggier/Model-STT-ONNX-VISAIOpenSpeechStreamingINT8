@@ -1,0 +1,6 @@
+# Model-STT-ONNX-VISAIOpenSpeechStreamingINT8
+VISAI OpenSpeech Streaming Flash CTC, 400 ms chunk / 320 ms look-ahead, public PyThaiNLP quantized INT8 encoder. Thai, English and Chinese. Data-only `.onnxmodel` for Nori Live Voice (not whole-clip dictation). Requires Nori with `visai-openspeech-ctc-stream-v1` adapter (v0.47.30). Model weights CC BY-SA 4.0: credit VISAI AI and PyThaiNLP; unchanged quantized assets repackaged, preserve license and attribution. Independent adapter's Apache-2.0 does not change model license.
+- [Original model](https://huggingface.co/VISAI-AI/visai-openspeech-streaming-flash-preview)
+- [Exact converter revision](https://huggingface.co/pythainlp/pythaiasr-visai-openspeech-streaming-flash-preview-onnx/tree/b35abbf0f09cd01d791ca58be16138ba3caad6d6)
+- [ModelLists](https://github.com/funggier/ModelLists)
+Build from exact public files saved in a local stage: `python package.py build --assets <folder> --output <new.onnxmodel>`. No network download, executable model code, or model weights tracked by Git. Verify with `python package.py verify <package>`. Native Windows CPU streaming and integrated Chromium Live Voice with real Thai ASR and TTS passed. See evidence/verification.md. The packaging script is Apache-2.0 (LICENSE-CODE-APACHE-2.0.txt); the model package carries CC BY-SA 4.0 (LICENSE.txt).

@@ -1,0 +1,24 @@
+{
+  "source_revision": "b35abbf0f09cd01d791ca58be16138ba3caad6d6",
+  "source": "https://huggingface.co/pythainlp/pythaiasr-visai-openspeech-streaming-flash-preview-onnx/tree/b35abbf0f09cd01d791ca58be16138ba3caad6d6",
+  "original": "https://huggingface.co/VISAI-AI/visai-openspeech-streaming-flash-preview",
+  "assets": {
+    "encoder_chunk_c5.int8.onnx": {
+      "size": 266345482,
+      "sha256": "bbe240fe4f8db49db10d5a86402ea325847367ad864e875dff1e3a669ab43400"
+    },
+    "frontend.fp32.onnx": {
+      "size": 1147710,
+      "sha256": "ce652eb1c30328b60a1c20381640552dd66f8dae03c2b59b7331f315cbf1e2aa"
+    },
+    "spec.json": {
+      "size": 212593,
+      "sha256": "03d1594837955c6272ecdde15e845ee01c788e5077965c354b735856502e1c2f",
+      "git_blob": "34a2d1881ce18bd85cd564d697546d34069dfeff"
+    },
+    "tokenizer.model": {
+      "size": 437113,
+      "sha256": "09932f3fff6cd869cc91de5bfb4f76599bff373e22bc1d26fe334a21dba3775f"
+    }
+  }
+}
